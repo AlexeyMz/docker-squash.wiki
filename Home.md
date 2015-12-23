@@ -25,7 +25,17 @@
 
 2. для построения
   * (вышеперечисленное для запуска)
-  * Monodevelop 5.10 и новее
+  * MonoDevelop 5.10 и новее
+
+#### Процедура развертывания:
+1. установить Mono 5.0 и MonoDevelop 5.10 ([инструкция](http://www.mono-project.com/docs/getting-started/install/linux/#debian-ubuntu-and-derivatives))
+2. построение проекта:
+
+  2.1 из MonoDevelop: открыть решение, выбрать конфигурацию, затем Build
+
+  2.2 из терминала: из директории решения выполнить `xbuild /p:Configuration=Release`
+
+3. конечные исполняемые файлы находятся в `ChainCompressor/bin/Release/`
 
 ### Пример, на котором все точно работает 
 [Работоспособная пошаговая инструкция проверки](https://github.com/AlexeyMz/docker-image-chain-compressor/wiki/Работоспособная-пошаговая-инструкция-проверки)
